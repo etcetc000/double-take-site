@@ -15,3 +15,7 @@ h1[tabindex="-1"]:focus{outline:none}
 .category-card .pool-count{margin:18px 0 0;font-size:12px;letter-spacing:0;line-height:1.5;color:var(--purple)}
 
 .exclusion-panel{margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}.exclusion-panel h3{font-size:16px}.exclusion-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}.exclusion-row small{display:block;color:var(--muted);font-size:11px}.exclusion-row .secondary{padding:8px 12px;min-height:40px;flex-shrink:0}.character-search-results{max-height:300px;overflow:auto}.exclusion-panel summary{cursor:pointer;margin-top:14px}.apply-settings{margin-top:18px}#category-form>label{margin-top:18px}
+
+.notes-panel{max-width:1150px;margin:28px auto;padding:24px;border:1px solid var(--border,#d9d2e6);border-radius:16px;background:var(--surface,#fff)}
+.notes-panel textarea{display:block;width:100%;min-height:140px;max-height:60vh;resize:vertical;padding:14px;border:1px solid #c9bedb;border-radius:10px;font:inherit;line-height:1.5;background:#fff;color:#231b30;box-sizing:border-box}
+.notes-panel textarea:focus{outline:2px solid #7c55c7;outline-offset:2px}
