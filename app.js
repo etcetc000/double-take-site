@@ -1,4 +1,4 @@
-import {deployment,apiUrl,assetUrl,siteUrl,startUpdateChecks} from './deployment.js?v=72a486a8fe7efc528f01';
+import {deployment,apiUrl,assetUrl,siteUrl,startUpdateChecks} from './deployment.js?v=e320aceadeb8e24c9882';
 const app=document.querySelector('#app'),banner=document.querySelector('#connection'),toastElement=document.querySelector('#toast'),instructions=document.querySelector('#how-dialog');
 const $=s=>document.querySelector(s);
 const escape=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

@@ -11,7 +11,21 @@ concurrency:
   group: pages
   cancel-in-progress: false
 jobs:
+  request-deployment:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      actions: write
+      contents: read
+    steps:
+      # Deploy-key pushes can sync files but cannot authorize a Pages deployment.
+      # Dispatch with this repository's workflow token, limited to this repository.
+      - run: gh workflow run pages.yml --repo "$GITHUB_REPOSITORY" --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}
   deploy:
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     environment:
